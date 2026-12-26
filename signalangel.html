@@ -215,7 +215,7 @@
             };
 
             var copytoclipboard = function (src) {
-                var pre = src.parentNode.parentNode.querySelector("pre");
+                var pre = src.parentNode.parentNode.querySelector(".content");
                 navigator.clipboard.writeText(pre.textContent).then(() => {
                     window.setTimeout(() => {
                         document.getElementById("feedback").style.display =
@@ -439,7 +439,7 @@ Vielen Dank für euer Zuhören/Zuschauen und den Input für den Talk "**${talk.t
         <h1>timov Signal Angel Templater</h1>
         <div id="feedback">success, text copied to clipboard</div>
         <div>
-            Version 0.10.0, released under GPL-2.0, source at
+            Version 0.10.1, released under GPL-2.0, source at
             <a
                 href="https://github.com/timove/sandbox/blob/main/signalangel.html"
                 >GitHub</a
