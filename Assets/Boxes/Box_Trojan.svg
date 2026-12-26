@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Ebene_2" xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0 0 161.4 61.1">
+  <!-- Generator: Adobe Illustrator 31.0.0, SVG Export Plug-In . SVG Version: 2.1.5 Build 84)  -->
+  <defs>
+    <style>
+      .st0 {
+        fill: #dfeed5;
+      }
+
+      .st1 {
+        fill: #031202;
+      }
+
+      .st2 {
+        fill: #75b54b;
+      }
+    </style>
+  </defs>
+  <g id="Content">
+    <g>
+      <rect class="st2" width="161.4" height="61.1"/>
+      <g>
+        <circle class="st1" cx="139.1" cy="50.6" r="5.7"/>
+        <rect class="st1" x="38.5" y="25.1" width="87.9" height="13.8"/>
+        <path class="st1" d="M140.4,50.6q-7-12.7-13.9-25.4v13.8q5.7,5.8,11.4,11.6H140.4Z"/>
+        <circle class="st1" cx="25.9" cy="50.6" r="5.7"/>
+        <path class="st1" d="M24.6,50.6q7-12.7,13.9-25.4v13.8q-5.7,5.8-11.4,11.6H24.6Z"/>
+        <path class="st1" d="M54.4,25.2c-.6-2-2.8-8-8.9-12.2-1.9-1.3-8.6-5.4-16.9-3.6-11.8,2.6-15.8,14.7-16,15.3,2.3.9,4.5,1.7,6.8,2.6l8.5-6q3.5-.1,7-.2,1.7,2,3.5,4.1H54.4Z"/>
+        <path class="st1" d="M118.8,25.2c3-6.6,8.8-10.7,15-10.7s11.9,4.1,15,10.7h-8.6c-.2-.4-2.4-4.3-6.4-4.5-4.5-.3-7.1,4.2-7.2,4.5H118.8Z"/>
+        <circle class="st0" cx="25.2" cy="16" r="1.4"/>
+        <rect class="st1" x="43.8" y="9.3" width="4.8" height="3.7" transform="translate(7.6 38.7) rotate(-49.1)"/>
+        <rect class="st1" x="36.6" y="6.3" width="4.8" height="3.7" transform="translate(15.3 40.2) rotate(-65.3)"/>
+        <rect class="st1" x="29.6" y="4.8" width="3.7" height="4.8"/>
+        <rect class="st1" x="48.5" y="15.6" width="4.8" height="3.7"/>
+        <path class="st1" d="M123.6,51.9q1-6.5,2-12.9h-5.6l2.2,12.9H123.6Z"/>
+        <path class="st1" d="M42.4,51.9q1-6.5,2-12.9h-5.5q1.1,6.4,2.1,12.9S42.4,51.9,42.4,51.9Z"/>
+        <rect class="st1" x="27.6" y="50.6" width="109.8" height="2.6"/>
+      </g>
+    </g>
+  </g>
+</svg>

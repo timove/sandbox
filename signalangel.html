@@ -1,6 +1,6 @@
 <!doctype html>
 <!-- //SPDX-License-Identifier: GPL-2.0 -->
-<!-- URLs für den Fahrplan gab's 2025 beim VOC unter https://c3voc.de/wiki/events:39c3:schedule
+<!-- URLs für den Fahrplan gab's 2025 beim VOC unter https://c3voc.de/wiki/events:40c3:schedule
      auch der Hub sieht nach einer guten Quelle aus, ggf. sogar "mehr live": https://git.cccv.de/hub/hub -->
 <html lang="en">
     <head>
@@ -10,60 +10,94 @@
 
         <style>
             @font-face {
-                font-family: "pilowlava";
-                src: URL("fonts/pilowlava/Fonts/webfonts/Pilowlava-Regular.woff2")
-                    format("woff2");
-            }
-            @font-face {
-                font-family: "spacegrotesk";
-                src: URL("fonts/space-grotesk-1.1.4/webfont/SpaceGrotesk-Regular.woff2")
-                    format("woff2");
-                src: URL("fonts/space-grotesk-1.1.4/webfont/SpaceGrotesk-Bold.woff2")
-                    format("woff2");
-                src: URL("fonts/space-grotesk-1.1.4/webfont/SpaceGrotesk-Light.woff2")
-                    format("woff2");
-                src: URL("fonts/space-grotesk-1.1.4/webfont/SpaceGrotesk-Medium.woff2")
-                    format("woff2");
-                /* https://events.ccc.de/congress/2024/infos/styleguide/v1/fonts/space-grotesk-1.1.4/webfont/SpaceGrotesk-SemiBold.woff2 */
-                src: URL("fonts/space-grotesk-1.1.4/webfont/SpaceGrotesk-SemiBold.woff2")
-                    format("woff2");
+                font-family: 'jersey10';
+                src: url('fonts/jersey-10-latin-400-normal.ttf') format('truetype');
+                src: url('fonts/jersey-10-latin-400-normal.woff') format('woff');
+                src: url('fonts/jersey-10-latin-400-normal.woff2') format('woff2');
             }
 
             @font-face {
-                font-family: "space-mono";
-                src: URL("fonts/space-mono/SpaceMono-Regular.ttf")
-                    format("truetype");
+                font-family: 'Hack';
+                font-weight: 400;
+                font-style: normal;
+                src: url('fonts/Hack-Regular.ttf') format('truetype');
+                src: url('fonts/Hack-Regular.woff') format('woff');
+                src: url('fonts/Hack-Regular.woff2') format('woff2');
             }
 
             @font-face {
-                font-family: "uncut-sans";
-                /* src: URL("fonts/uncut-sans/Webfonts/UncutSans-Regular.woff2") */
-                src: URL("https://events.ccc.de/congress/2024/infos/styleguide/v1/fonts/uncut-sans/Webfonts/UncutSans-Regular.woff2")
-                    format("woff2");
+                font-family: 'Hack';
+                font-weight: 400;
+                font-style: italic;
+                src: url('fonts/Hack-Italic.ttf') format('truetype');
+                src: url('fonts/Hack-Italic.woff') format('woff');
+                src: url('fonts/Hack-Italic.woff2') format('woff2');
+            }
+
+            @font-face {
+                font-family: 'Hack';
+                font-weight: 700;
+                font-style: normal;
+                src: url('fonts/Hack-Bold.ttf') format('truetype');
+                src: url('fonts/Hack-Bold.woff') format('woff');
+                src: url('fonts/Hack-Bold.woff2') format('woff2');
+            }
+
+            @font-face {
+                font-family: 'Hack';
+                font-weight: 700;
+                font-style: italic;
+                src: url('fonts/Hack-BoldItalic.ttf') format('truetype');
+                src: url('fonts/Hack-Bolditalic.woff') format('woff');
+                src: url('fonts/Hack-Bolditalic.woff2') format('woff2');
             }
 
             :root {
-                --color-primary: #ff5053;
-                --color-highlight: #fef2ff;
-                --color-accent-a: #b2aaff;
-                --color-accent-b: #6a5fdb;
-                --color-accent-c: #29114c;
-                --color-accent-d: #261a66;
-                --color-accent-e: #190b2f;
-                --color-background: #0f000a;
+                --color-background: #000;
+                --color-dark: #031202;
+                --color-neutral: #DFEED5;
+                --color-primary: #75B54B;
+                --color-additional-01: #13AEA3;
+                --color-additional-02: #999FCD;
+                --color-additional-03: #B78FBF;
+                --color-additional-04: #EB5D9D;
+                --color-additional-05: #EB6F83;
+                --color-additional-06: #F28931;
+                --color-additional-07: #FAB93E;
+                --color-additional-08: #7EAE83;
+                --color-additional-09: #3B5831;
+                --color-additional-10: #B69D93;
+                --color-additional-11: #584744;
+
             }
 
             body {
                 background: var(--color-background);
-                color: var(--color-primary);
+                color: var(--color-neutral);
                 /* font-family: "uncut-sans", sans; */
-                font-family: "uncut-sans";
+                font-family: "hack";
             }
 
             h1,
             h2,
             h3 {
-                color: var(--color-highlight);
+                font-family: "jersey10";
+            }
+
+            h1 {
+                color: var(--color-primary);
+                /*color: var(--color-additional-08);*/
+
+            }
+
+            h2 {
+                color: var(--color-additional-08);
+
+            }
+
+            h3 {
+                color: var(--color-additional-09);
+                margin: 30px 0 0 0;
             }
 
             a {
@@ -76,11 +110,12 @@
 
             .copybutton {
                 position: relative;
-                color: var(--color-accent-a);
+                color: var(--color-additional-01);
+                /*color: var(--color-accent-a);*/
                 cursor: pointer;
             }
 
-            .copybutton::before {
+            /*.copybutton::before {
                 background-color: currentColor;
                 mask-position: center;
                 mask-size: 20px;
@@ -93,15 +128,17 @@
                 top: 0;
                 bottom: 0;
                 width: 20px;
-            }
+            }*/
 
             .copybutton input {
-                padding: 6px 6px 6px 38px;
-                color: var(--color-accent-a);
-                background: var(--color-accent-d);
+                /*padding: 6px 6px 6px 38px;*/
+                color: var(--color-background);
+                background: var(--color-primary);
                 border: none;
                 outline: none;
                 cursor: pointer;
+                font-family: "hack";
+                padding: 2px;
             }
 
             input[type="text"] {
@@ -126,6 +163,17 @@
                 padding: 8px;
                 display: none;
             }
+
+            #logo {
+                position: fixed;
+                top: 10px;
+                right: 10px;
+
+            }
+
+            .content {
+                width: 70em;
+            }
         </style>
 
         <script>
@@ -134,12 +182,12 @@
                 community: { schedule: { conference: [] } },
             };
 
-            const roomToFediHashtag = [
-                { room: "One", hashtag: "#39C3one" },
-                { room: "Ground", hashtag: "#39C3ground" },
-                { room: "Zero", hashtag: "#39C3zero" },
-                { room: "Fuse", hashtag: "#39Cfuse" },
-            ];
+            // const roomToFediHashtag = [
+            //     { room: "One", hashtag: "#40C3one" },
+            //     { room: "Ground", hashtag: "#40C3ground" },
+            //     { room: "Zero", hashtag: "#40C3zero" },
+            //     { room: "Fuse", hashtag: "#39Cfuse" },
+            // ];
 
             function debounce(func, timeout = 300) {
                 let timer;
@@ -183,9 +231,9 @@
                 var txtSpeakers = talk.persons
                     .map((p) => p.public_name)
                     .join(", ");
-                var txtFediHashtag = roomToFediHashtag.find(
-                    (r) => r.room === talk.room,
-                ).hashtag;
+                // var txtFediHashtag = roomToFediHashtag.find(
+                //     (r) => r.room === talk.room,
+                // ).hashtag;
 
                 var txtLanguageHintEn = "";
                 if (talk.language === "en") {
@@ -210,8 +258,6 @@ Hello and welcome to the lecture "**${talk.title}**" by *${txtSpeakers}* - *${ta
 
 I'm your Signal Angel for this talk. If you have questions please mention me (prefix your question with @${txtAngleHandleMatrix}) and I'll relay them to the speaker during the Q&A. Also please tell me your questions during the talk and not all at the end so it's easier for me to catch them.
 
-You can participate through this chat room, and you can ask your questions using the Fediverse using the tag **${txtFediHashtag}** in your toots.
-
 That’s all. Thank you in advance and enjoy the congress wherever you are!
 `;
 
@@ -221,12 +267,10 @@ Hallo und willkommen zum Vortrag "**${talk.title}**" gehalten von *${txtSpeakers
 Ich bin der Signal Angel für diesen Talk. Wenn ihr Fragen habt sagt mir Bescheid (schreibt ein @${txtAngleHandleMatrix} davor) und ich reiche die Fragen weiter während der Fragerunde am Ende des Vortrags. Bitte stellt eure Fragen direkt wenn ihr sie habt und nicht alle auf einmal am Ende, dann ist das für mich einfacher.
 
 Ich danke euch und wünsche viel Spaß mit dem Talk!
-
-Ihr könnt außerdem auch Fragen über das Fediverse stellen, indem ihr den Toot mit dem Tag **${txtFediHashtag}** verseht.
 `;
 
                 talk.saTranslationAdviceEn = `
-Please find live translation/interpretation of #39C3 talks by the excellent @c3lingo:matrix.org team on [https://audio.c3lingo.org/](https://audio.c3lingo.org/)
+Please find live translation/interpretation of #40C3 talks by the excellent @c3lingo:matrix.org team on [https://audio.c3lingo.org/](https://audio.c3lingo.org/)
 `;
 
                 talk.saTranslationAdviceDe = `
@@ -234,11 +278,11 @@ Live Übersetzungen für diesen Vortrag werden vom exzellentem Team von @c3lingo
 `;
 
                 talk.saEndingEn = `
-Thank you for listening and/or participating at the talk "**${talk.title}**" in #39C3 *${talk.room}* wherever you are!
+Thank you for listening and/or participating at the talk "**${talk.title}**" in #40C3 *${talk.room}* wherever you are!
 `;
 
                 talk.saEndingDe = `
-Vielen Dank für euer Zuhören/Zuschauen und den Input für den Talk "**${talk.title}**" auf dem #39c3 in *${talk.room}*, wo immer ihr seid! 
+Vielen Dank für euer Zuhören/Zuschauen und den Input für den Talk "**${talk.title}**" auf dem #40c3 in *${talk.room}*, wo immer ihr seid! 
 `;
 
                 return talk;
@@ -249,9 +293,9 @@ Vielen Dank für euer Zuhören/Zuschauen und den Input für den Talk "**${talk.t
                                           <h3>${header}</h3>
                                           <div>
                                             <div class="copybutton">
-                                              <input type="button" onclick="copytoclipboard(this)" value="copy to clipboard"/>
+                                              <input type="button" onclick="copytoclipboard(this)" value="copy"/>
                                             </div>
-                                            <pre>${content}</pre>
+                                            <div class="content">${content}</div>
                                           </div>
                                       `;
             };
@@ -345,7 +389,8 @@ Vielen Dank für euer Zuhören/Zuschauen und den Input für den Talk "**${talk.t
             };
 
             fetch(
-                "https://fahrplan.events.ccc.de/congress/2025/fahrplan/schedules/fahrplan.json",
+                "https://fahrplan.events.ccc.de/congress/2026/schedules/schedule.json"
+                // "https://fahrplan.events.ccc.de/congress/2025/fahrplan/schedules/fahrplan.json",
             )
                 .then((resp) => resp.json())
                 .then((data) => {
@@ -353,7 +398,7 @@ Vielen Dank für euer Zuhören/Zuschauen und den Input für den Talk "**${talk.t
                     triggerSearch();
                 })
                 .catch((e) => {
-                    fetch("https://signal.beebase.de/fahrplan.json")
+                    fetch("https://signal.beebase.de/schedule.json")
                         .then((resp) => resp.json())
                         .then((data) => {
                             schedules.main = data;
@@ -390,10 +435,11 @@ Vielen Dank für euer Zuhören/Zuschauen und den Input für den Talk "**${talk.t
         </script>
     </head>
     <body>
+        <div id="logo"><img src="Assets/Logos/40C3_Logo_0.svg" width="100"/></div>
         <h1>timov Signal Angel Templater</h1>
         <div id="feedback">success, text copied to clipboard</div>
         <div>
-            Version 0.9.18, released under GPL-2.0, source at
+            Version 0.10.0, released under GPL-2.0, source at
             <a
                 href="https://github.com/timove/sandbox/blob/main/signalangel.html"
                 >GitHub</a

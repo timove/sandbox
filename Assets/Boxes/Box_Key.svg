@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Ebene_2" xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0 0 44.4 210.1">
+  <!-- Generator: Adobe Illustrator 31.0.0, SVG Export Plug-In . SVG Version: 2.1.5 Build 84)  -->
+  <defs>
+    <style>
+      .st0 {
+        fill: #031202;
+      }
+
+      .st1 {
+        fill: #75b54b;
+      }
+    </style>
+  </defs>
+  <g id="Content">
+    <g>
+      <rect class="st1" y="0" width="44.4" height="210.1"/>
+      <g>
+        <rect class="st0" x="20.2" y="25" width="7.6" height="117.6"/>
+        <path class="st0" d="M37.8,180.7H10.2v-42.4h27.6S37.8,180.7,37.8,180.7ZM18.8,172.1h10.3v-25.2h-10.3S18.8,172.1,18.8,172.1Z"/>
+        <rect class="st0" x="10.9" y="25" width="16.9" height="9.3"/>
+        <rect class="st0" x="14.2" y="44.5" width="13.6" height="10.7"/>
+        <rect class="st0" x="10.9" y="65.4" width="16.9" height="14.4"/>
+      </g>
+    </g>
+  </g>
+</svg>
