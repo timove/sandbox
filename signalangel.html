@@ -172,7 +172,7 @@
             }
 
             .content {
-                width: 70em;
+                max-width: 70em;
             }
         </style>
 
@@ -277,6 +277,23 @@ Please find live translation/interpretation of #40C3 talks by the excellent @c3l
 Live Übersetzungen für diesen Vortrag werden vom exzellentem Team von @c3lingo:matrix.org bereitgestellt unter [https://audio.c3lingo.org/](https://audio.c3lingo.org/)
 `;
 
+                talk.saTranslationAdviceFr = `
+Retrouvez la traduction et l'interprétation en direct des conférences de #40C3 par l'excellente équipe @c3lingo:matrix.org sur [https://audio.c3lingo.org/](https://audio.c3lingo.org/)
+`;
+
+                talk.saTranslationAdviceEs = `
+Encuentra traducción e interpretación en vivo de las charlas de #40C3 por el excelente equipo @c3lingo:matrix.org en [https://audio.c3lingo.org/](https://audio.c3lingo.org/)
+`;
+
+                // Lettisch
+                talk.saTranslationAdviceLa = `
+Atrodiet #40C3 priekšlasījumu tulkošanu un interpretāciju tiešsaistē no lieliskās komandas @c3lingo:matrix.org vietnē [https://audio.c3lingo.org/](https://audio.c3lingo.org/)
+`;
+
+                talk.saTranslationAdviceJp = `
+素晴らしい @c3lingo:matrix.org チームによる #40C3 講演のライブ翻訳・通訳を [https://audio.c3lingo.org/](https://audio.c3lingo.org/) でご利用いただけます。
+`;
+
                 talk.saEndingEn = `
 Thank you for listening and/or participating at the talk "**${talk.title}**" in #40C3 *${talk.room}* wherever you are!
 `;
@@ -315,6 +332,22 @@ Vielen Dank für euer Zuhören/Zuschauen und den Input für den Talk "**${talk.t
                     renderSnippet(
                         "Hinweis auf c3lingo live Übersetzungen, de",
                         st.saTranslationAdviceDe,
+                    ) +
+                    renderSnippet(
+                        "Hinweis auf c3lingo live Übersetzungen auf Lettisch, la",
+                        st.saTranslationAdviceLa,
+                    ) +
+                    renderSnippet(
+                        "Hinweis auf c3lingo live Übersetzungen auf Spanisch, es",
+                        st.saTranslationAdviceEs,
+                    ) +
+                    renderSnippet(
+                        "Hinweis auf c3lingo live Übersetzungen auf Japanisch, jp",
+                        st.saTranslationAdviceJp,
+                    ) +
+                    renderSnippet(
+                        "Hinweis auf c3lingo live Übersetzungen auf Französisch, fr",
+                        st.saTranslationAdviceFr,
                     )
                     // https://audio.c3lingo.org/
                 );
@@ -439,7 +472,7 @@ Vielen Dank für euer Zuhören/Zuschauen und den Input für den Talk "**${talk.t
         <h1>timov Signal Angel Templater</h1>
         <div id="feedback">success, text copied to clipboard</div>
         <div>
-            Version 0.10.1, released under GPL-2.0, source at
+            Version 0.11.0, released under GPL-2.0, source at
             <a
                 href="https://github.com/timove/sandbox/blob/main/signalangel.html"
                 >GitHub</a
