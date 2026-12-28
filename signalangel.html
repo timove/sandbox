@@ -294,6 +294,20 @@ Atrodiet #40C3 priekšlasījumu tulkošanu un interpretāciju tiešsaistē no li
 素晴らしい @c3lingo:matrix.org チームによる #40C3 講演のライブ翻訳・通訳を [https://audio.c3lingo.org/](https://audio.c3lingo.org/) でご利用いただけます。
 `;
 
+
+
+                talk.saTranslationAdvicePl = `
+Znajdźcie żywe tłumaczenie/interpretację wykładów #40C3 od wspaniałego zespołu @c3lingo:matrix.org na https://audio.c3lingo.org/
+`;
+
+                talk.saTranslationAdvicePtBr = `
+Encontre a tradução/interpretação ao vivo das palestras do #40C3 pela excelente equipe @c3lingo:matrix.org em https://audio.c3lingo.org/
+`;
+
+
+
+
+
                 talk.saEndingEn = `
 Thank you for listening and/or participating at the talk "**${talk.title}**" in #40C3 *${talk.room}* wherever you are!
 `;
@@ -348,6 +362,14 @@ Vielen Dank für euer Zuhören/Zuschauen und den Input für den Talk "**${talk.t
                     renderSnippet(
                         "Hinweis auf c3lingo live Übersetzungen auf Französisch, fr",
                         st.saTranslationAdviceFr,
+                    ) +
+                    renderSnippet(
+                        "Hinweis auf c3lingo live Übersetzungen auf Polnisch, pl",
+                        st.saTranslationAdvicePl,
+                    ) +
+                    renderSnippet(
+                        "Hinweis auf c3lingo live Übersetzungen auf Portugisisch (Brasisilien), pt-br",
+                        st.saTranslationAdvicePtBr,
                     )
                     // https://audio.c3lingo.org/
                 );
@@ -472,7 +494,7 @@ Vielen Dank für euer Zuhören/Zuschauen und den Input für den Talk "**${talk.t
         <h1>timov Signal Angel Templater</h1>
         <div id="feedback">success, text copied to clipboard</div>
         <div>
-            Version 0.11.0, released under GPL-2.0, source at
+            Version 0.11.1, released under GPL-2.0, source at
             <a
                 href="https://github.com/timove/sandbox/blob/main/signalangel.html"
                 >GitHub</a
